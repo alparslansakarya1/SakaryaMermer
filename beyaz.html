@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>sakaryamermer - Beyaz mermer modelleri</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html"><img class="logo" src="resimler/Logo.jpg" alt="Sakarya Mermer"></a>
+    <button id="menuButonu">Menü</button>
+    <nav id="menu"><a href="index.html">Anasayfa</a><a href="hakkimizda.html">Hakkımızda</a><a href="index.html#urunler">Ürünler</a><a href="projeler.html">Projeler</a><a href="iletisim.html">İletişim</a></nav>
+  </header>
+  <div class="kapak"><h1>Beyaz mermer modelleri</h1></div>
+  <main>
+    <h2>Beyaz mermer modelleri</h2>
+    <div id="urunListesi" class="urunler"></div>
+  </main>
+  <footer>© 2026 Sakarya Mermer (ders projesi)</footer>
+  <script src="script.js"></script>
+  <script>
+    let adlar = ["Altissimo", "Arabescato Corchia", "Arabescato Gioia", "Arabescato Verde", "Bianco Gioia", "Bianco Lasa", "Calacatta Borghini", "Calacatta Cremo", "Calacatta Lucia", "Calacatta Miele", "Calacatta Oro", "Calacatta Oro Verde", "Calacatta Rosso Venato", "Calacatta Vagli", "Calacatta Viola", "Carrara Fiammace", "Carrara Venato", "Cristallo"];
+    urunleriGoster(adlar, "beyaz");
+  </script>
+</body>
+</html>
